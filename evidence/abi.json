@@ -1,0 +1,10 @@
+{
+  "ctor": {
+    "params": [["site", "string"], ["start", "string"]],
+    "kwparams": {}
+  },
+  "methods": {
+    "observe": {"params": [], "kwparams": {}, "readonly": false, "ret": "null", "payable": false},
+    "report": {"params": [], "kwparams": {}, "readonly": true, "ret": "string"}
+  }
+}

@@ -1,0 +1,3 @@
+* text=auto eol=lf
+evidence/open_meteo.json -text
+evidence/power.json -text

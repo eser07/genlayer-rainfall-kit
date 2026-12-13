@@ -1,0 +1,49 @@
+{
+  "site": "istanbul",
+  "start": "2024-01-01",
+  "threshold_cmm": 500,
+  "days": [
+    {
+      "date": "2024-01-01",
+      "open_meteo_cmm": 70,
+      "nasa_power_cmm": 3,
+      "decision": "both_below"
+    },
+    {
+      "date": "2024-01-02",
+      "open_meteo_cmm": 760,
+      "nasa_power_cmm": 677,
+      "decision": "both_at_or_above"
+    },
+    {
+      "date": "2024-01-03",
+      "open_meteo_cmm": 110,
+      "nasa_power_cmm": 103,
+      "decision": "both_below"
+    },
+    {
+      "date": "2024-01-04",
+      "open_meteo_cmm": 690,
+      "nasa_power_cmm": 145,
+      "decision": "disagree"
+    },
+    {
+      "date": "2024-01-05",
+      "open_meteo_cmm": 60,
+      "nasa_power_cmm": 38,
+      "decision": "both_below"
+    },
+    {
+      "date": "2024-01-06",
+      "open_meteo_cmm": 0,
+      "nasa_power_cmm": 6,
+      "decision": "both_below"
+    },
+    {
+      "date": "2024-01-07",
+      "open_meteo_cmm": 320,
+      "nasa_power_cmm": 1325,
+      "decision": "disagree"
+    }
+  ]
+}

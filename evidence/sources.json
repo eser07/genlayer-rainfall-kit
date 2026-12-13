@@ -1,0 +1,13 @@
+{
+  "captured_utc": "2026-12-13T15:05:08Z",
+  "files": {
+    "open_meteo.json": {
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=41.01&longitude=28.98&start_date=2024-01-01&end_date=2024-01-07&daily=precipitation_sum&timezone=GMT&models=era5&precipitation_unit=mm",
+      "sha256": "61377c0321b3c37b316bba617a315b52739d5ba97224e1b37471e9a4de000937"
+    },
+    "power.json": {
+      "url": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=PRECTOTCORR&community=AG&longitude=28.98&latitude=41.01&start=20240101&end=20240107&format=JSON&time-standard=UTC",
+      "sha256": "0e4c3fc50eaf66360e6cb26a1857922b57539a2a5d727caa99ed088f6e22a406"
+    }
+  }
+}
